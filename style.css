@@ -1,0 +1,486 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box;
+}
+body{
+    font-family:"Ubuntu", sans-serif;
+}
+:root{
+    --golden: #ffae00;
+    --color-2:#3C3C41;
+}
+/* container 1 */
+.container-1{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.541),rgba(0, 0, 0, 0.363)), url(images/home_bg.jpeg);
+    background-size: cover;
+    height: 600px;
+}
+.container-1 nav{
+    justify-content: space-between;
+    margin: 0 100px;
+    display: flex;
+}
+.container-1 nav ul{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+}
+.container-1 nav ul li a {
+    text-decoration: none;
+    color:white;
+    width: 15px;
+    margin: 30px;
+}
+.container-1 nav ul li:hover{
+    border: 1px solid white;
+    border-radius: 10px;
+}
+#logo {
+    width: 70px;
+    transition: all 2s;
+}
+#logo:hover{
+    transform: rotate(360deg);    
+    cursor: pointer;
+}
+.container-1 header{
+    text-align: center;
+    margin: 150px;
+    color: white;
+}
+span{
+    color: var(--golden);
+    animation-name: span-1;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: inherit;
+}
+@keyframes span-1{
+    0%{
+        filter: drop-shadow(5px 5px 5px );
+    }
+    50%{
+        filter: drop-shadow(10px 10px 20px );
+    }
+    100%{
+        filter: drop-shadow(5px 5px 5px );
+    }
+}
+.container-1 header h5 {
+    padding: 30px 0;
+
+}
+.container-1 header a{
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 15px 30px;
+    text-decoration: none;
+    transition: all 800ms  ;
+}
+.container-1 header a:hover{
+    background-color: white;
+    color:var(--color-2) ;
+}
+/* container 2 */
+.container-2{
+    background-color: rgb(239, 240, 234);
+    height: 700px;
+    
+}
+.container-2 .head{
+    text-align: center;
+    color: var(--color-2);
+    padding: 40px 0;
+}
+.container-2 .head p{
+    padding: 20px 0;
+}
+.container-2 .head h2{
+    font-size: 40px;
+}
+.container-2 .section{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+}
+.container-2 .section .section1{
+    color: var(--color-2);
+    padding: 30px;
+}
+.container-2 .section .section1 p{
+    line-height: 30px;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+.container-2 .section .section1 a{
+    background-color:var(--color-2);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-top: 60px;
+    transition: all 500ms;
+    animation-name: button;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes button
+{
+    0%{
+        box-shadow: 0 0 0 5px rgba(79, 83, 83, 0.733);
+    }
+    35%{
+        box-shadow: 0 0 0 10px rgba(79, 83, 83, 0.466);
+    }
+    60%{
+        box-shadow: 0 0 0 15px rgba(79, 83, 83, 0.219);
+    }100%{
+        box-shadow: 0 0 0 20px rgba(79, 83, 83, 0);
+    }
+
+}
+.container-2 .section .section1 a:hover{
+    background-color: transparent;
+    color: var(--color-2);
+    border: 1px solid var(--color-2);
+}
+/* container3 */
+.container-3 {
+    background-image: url(images/offer-background.jpg);
+    height: 600px;
+
+}
+.container-3 .title{
+    text-align: center;
+}
+.container-3 .title h2{
+    color: var(--golden);
+    padding: 30px 0;
+    font-size: 40px;
+}
+.container-3 .title p{
+    color: white;
+}
+.container-3 .menu{
+    display: flex;
+    margin-top: 80px;
+    justify-content: space-evenly;
+    text-align: center;
+}
+.container-3 .all img{
+    width: 180px;
+    transition: all 3s;
+}
+.container-3 .all img:hover{
+    transform: rotate(360deg);
+}
+.container-3  .all p{
+    color: rgb(172, 167, 167);
+    font-size: smaller;
+
+}
+.container-3  .all h3{
+    color: white;
+    padding: 20px;
+}
+.container-3  .all p span{
+    color: var(--golden);
+    font-size: large;
+    animation-name: span-1;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+/* CONTAINER-4 */
+.container-4{
+    background-color: rgb(248, 248, 240);
+    height: 1150px;
+}
+.container-4 header{
+    text-align: center;
+    padding: 30px 0;
+    color: var(--color-2);
+}
+.container-4 header p span{
+    animation-name: span-2;
+    font-size: larger;
+}
+.container-4 .section{
+    display: grid;
+    grid-template-columns: repeat(2,500px);
+    justify-content: center;
+}
+.container-4 .section .card .text {
+    color: var(--color-2);
+    padding: 10px;
+}
+.container-4 .section .card .text h3{
+    border-bottom: #686868 1px dashed;
+    text-transform: uppercase;
+    padding: 10px;
+    position: relative;
+}
+.container-4 .section .card .text h3 span{
+    position: absolute;
+    right: 0;
+    animation-name: span-2;
+}
+@keyframes span-2{
+    0%{
+        filter: drop-shadow(5px 5px 5px black);
+    }
+    50%{
+        filter: drop-shadow(10px 10px 20px black);
+    }
+    100%{
+        filter: drop-shadow(5px 5px 5px black);
+    }
+}
+.container-4 .section .card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+.container-4 .card img{
+    width: 90px;
+    border-radius: 100%;
+}
+
+.container-4 .button{
+    text-align: center;
+    padding-top: 30px;
+}
+.container-4 .button a{
+    text-decoration: none;
+    color: rgb(248, 248, 240);
+    background-image: url(images/daytime_bg.jpeg);
+    padding: 10px 25px;
+    border-radius: 15px; 
+    animation-name: button-a;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    font-size: larger;
+    transition: all 800ms;
+}
+.container-4 .button a:hover{
+    color: var(--golden);
+    border: 1px solid var(--golden);
+}
+@keyframes button-a
+{
+    0%{
+        box-shadow: 0 0 0 5px rgba(79, 83, 83, 0.733);
+    }
+    35%{
+        box-shadow: 0 0 0 10px rgba(79, 83, 83, 0.466);
+    }
+    60%{
+        box-shadow: 0 0 0 15px rgba(0, 0, 0, 0.219);
+    }100%{
+        box-shadow: 0 0 0 20px rgba(0, 2, 2, 0);
+    }
+}
+/* container-5 */
+.container-5{
+    background-image: url(images/daytime_bg.jpeg);
+    display: grid;
+    grid-template-columns: repeat(4,300px);
+    justify-content: center;
+    align-items: center;
+}
+.container-5 .card {
+    padding: 60px;
+    text-align: center;
+    color: var(--color-2);
+}
+/* Container6 */
+.container-6{
+    background-image: url(images/offer-background.jpg);
+    height: 650px;
+}
+.container-6 h1{
+    color: aliceblue;
+    text-align: center;
+    padding: 50px;
+}
+.container-6 .gallery {
+    display: grid;
+    grid-template-columns: repeat(3,250px);
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+}
+.container-6 .gallery img{
+    width: 250px;
+    text-align: center;
+    height: 180px;
+    border-radius: 20px;
+    font-size: larger;
+    transition: all 1s;
+    transform: skew(20deg);
+}
+.container-6 .gallery img:hover{
+    scale: 1.1;
+    transform: skew(0deg);
+}
+/* Container 7 */
+.container-7{
+    display: grid;
+    grid-template-columns: repeat(2,500px);
+    justify-content: center;
+    align-content:center ;
+    margin-top: 50px;
+    height: 550px;
+}
+.container-7 .left-secion{
+    color: #686868;
+}
+.container-7 .left-secion h2{
+    font-size: 30px;
+    margin: 30px;
+}
+.container-7 .left-secion a{
+    text-decoration: none;
+}
+.container-7 .left-secion a span{
+    font-size: 40px;
+    color: #686868;
+    
+}
+.container-7 .right-section input{
+    width: 100%;
+    height: 50px;
+    color: #686868;
+    background-color: #eee9e9;
+    border: 2px solid #eee9e9;
+    margin: 20px;
+    padding-left: 10px;
+}
+.container-7 .right-section textarea{
+    width: 100%;
+    height: 100px;
+    margin: 20px;
+    padding-top: 10px;
+    padding-left: 10px;
+    background-color: #eee9e9;
+    border: 2px solid #eee9e9;
+    color: #686868;
+}
+.container-7 .right-section a{
+    text-decoration: none;
+    color: #eee9e9;
+    background-color: var(--golden);
+    padding: 10px 20px;
+    margin: 20px;
+    font-size: larger;
+    border-radius: 10px;
+    animation-name: button-a;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    transition: all 1s;
+}
+.container-7  .right-section a:hover{
+    color: var(--golden);
+    border: 1px solid var(--golden);
+    background-color: transparent;
+}
+/* Footer */
+footer{
+    background-color: #3C3C41;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: #ffae00 solid 1px;
+}
+footer p a{
+    color: #eee9e9;
+    text-decoration: none;
+}
+footer p{
+    color: #eee9e9;
+}
+/* Resposive */
+/* small screan */
+@media (max-width:1000px){
+    .container-1 nav{
+        margin: 0 30px;
+        justify-content: space-evenly;
+    }
+    .container-2{
+        height: 800px;
+    }
+    .container-5{
+        grid-template-columns: repeat(4,250px);
+    }
+    .container-7{
+        grid-template-columns: repeat(2,400px);
+    }
+}
+/* mobile media*/
+@media (max-width:600px){
+    .container-1 nav{
+        flex-direction: column;
+        align-items: center;
+    }
+    #logo{
+        width: 100px;
+    }
+    .container-1 header{
+        margin: 50px;
+    }
+    .container-1{
+        height: 400px;
+    }
+    .container-2 .head{
+        padding: 30px 0 0 0;
+    }
+    .container-2{
+        height: 500px;
+    }
+    .container-2 .section2 img{
+        display: none;
+    }
+    .container-2 .section .section1{
+    padding: 0 0 0 30px;
+    }
+    .container-3{
+        height: 1300px;
+    }
+    .container-3 .menu{
+        flex-direction: column;
+    }
+    .container-3  .all{
+        margin-bottom: 50px;
+    }
+    .container-4{
+        height: 2000px;
+    }
+    .container-4 .section{
+        grid-template-columns: 500px;
+    }
+    .container-5{
+        grid-template-columns: repeat(2,300px);
+    }
+    .container-6{
+        height: 900px;
+    }
+    .container-6 .gallery{
+        grid-template-columns: repeat(2,200px);
+    }
+    .container-6 .gallery img{
+        width: 200px;
+    }
+    .container-7{
+        grid-template-columns: repeat(2,250px);
+    }
+}
